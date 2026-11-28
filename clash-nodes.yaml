@@ -359,6 +359,30 @@ proxies:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
   flow: xtls-rprx-vision
+- name: tw-TW-1
+  type: vless
+  server: n04.jinggai.online
+  port: 8443
+  uuid: 91ad30e9-ab06-4b4c-9fb9-1c2aa97d8b3a
+  encryption: none
+  udp: true
+  tls: true
+  servername: n04.jinggai.online
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /nvl-n04-ws/e0577fe8fd7c8823
+    headers:
+      Host: n04.jinggai.online
+- name: tw-TW-2
+  type: trojan
+  server: 125.227.86.45
+  port: 443
+  password: 0a9f1f5a397bd427
+  udp: true
+  sni: tg.freecodes
+  skip-cert-verify: true
+  network: grpc
 proxy-groups:
 - name: 自动选择
   type: url-test
@@ -396,6 +420,8 @@ proxy-groups:
   - vless-US-28
   - vless-US-29
   - vless-US-30
+  - tw-TW-1
+  - tw-TW-2
 - name: 手动选择
   type: select
   proxies:
@@ -430,5 +456,7 @@ proxy-groups:
   - vless-US-28
   - vless-US-29
   - vless-US-30
+  - tw-TW-1
+  - tw-TW-2
 rules:
 - MATCH,自动选择
