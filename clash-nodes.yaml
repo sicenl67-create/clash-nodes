@@ -291,4 +291,4 @@ proxy-groups:
   - 美国_318198
   - 自动选择
 rules:
-- MATCH,自动选择
+- MATCH,手动选择
