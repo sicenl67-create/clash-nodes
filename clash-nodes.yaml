@@ -15,6 +15,15 @@ dns:
   - https://1.1.1.1/dns-query
   - https://8.8.8.8/dns-query
 proxies:
+- name: singapore-linux
+  type: vless
+  server: sg-sgp12.tryaltare.ai
+  port: 30615
+  uuid: 35df4d47-f3b8-4b62-9ffd-47f7715715db
+  encryption: none
+  udp: true
+  tls: false
+  network: tcp
 - name: ss-US-1
   type: ss
   server: 216.9.225.189
@@ -579,6 +588,7 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
+  - singapore-linux
   - ss-US-1
   - ss-JP-2
   - ss-JP-3
@@ -630,6 +640,7 @@ proxy-groups:
   type: select
   proxies:
   - 自动选择
+  - singapore-linux
   - ss-US-1
   - ss-JP-2
   - ss-JP-3
