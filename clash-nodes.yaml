@@ -581,6 +581,29 @@ proxies:
     public-key: F6C33iIbfmt1mUsuLTarIC8ygdHKMqsaGvrSQltyxUo
     short-id: 429499c03d4cc8a0
   udp: true
+- name: th-TH-1
+  type: vless
+  server: 45.154.26.63
+  port: 443
+  uuid: ff85e702-b605-4109-884d-2c1f065d0954
+  encryption: none
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  reality-opts:
+    public-key: MiQ5B4j6In71lWvCi0vO_DkVSDb7sii34bh5efBMswk
+    short-id: 3c032a7e
+- name: th-TH-2
+  type: trojan
+  server: th001.zestapp778.com
+  port: 33079
+  password: 5t6i121em5lkmsmk
+  udp: true
+  sni: th001.zestapp778.com
+  skip-cert-verify: true
 proxy-groups:
 - name: 自动选择
   type: url-test
@@ -636,6 +659,8 @@ proxy-groups:
   - kr-1
   - kr-2
   - kr-3
+  - th-TH-1
+  - th-TH-2
 - name: 手动选择
   type: select
   proxies:
@@ -688,5 +713,7 @@ proxy-groups:
   - kr-1
   - kr-2
   - kr-3
+  - th-TH-1
+  - th-TH-2
 rules:
 - MATCH,自动选择
