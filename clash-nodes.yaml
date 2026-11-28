@@ -15,188 +15,350 @@ dns:
   - https://1.1.1.1/dns-query
   - https://8.8.8.8/dns-query
 proxies:
-- name: shadowsocks-1827146549
+- name: ss-US-1
   type: ss
-  server: 156.146.38.170
+  server: 216.9.225.189
+  port: 443
+  cipher: 2022-blake3-aes-256-gcm
+  password: Q2YsIzc5YkchSFjsqUZWrQAFtsSpqf7XxYxkG4+Jbsk=:zT1SecPttPY/XPW6NwjK5Wql+/6zbcGSDJK21Jk8uLo=
+  udp: true
+- name: ss-JP-2
+  type: ss
+  server: 149.22.87.240
   port: 443
   cipher: aes-128-gcm
-  password: "shadowsocks"
+  password: shadowsocks
   udp: true
-- name: shadowsocks-1827146742
+- name: ss-JP-3
   type: ss
-  server: 37.19.198.244
+  server: 149.22.87.241
   port: 443
   cipher: aes-128-gcm
-  password: "shadowsocks"
+  password: shadowsocks
   udp: true
-- name: shadowsocks-1827146667
+- name: ss-JP-4
   type: ss
-  server: 173.244.56.9
+  server: 149.22.87.204
   port: 443
   cipher: aes-128-gcm
-  password: "shadowsocks"
+  password: shadowsocks
   udp: true
-- name: shadowsocks-1827146815
+- name: ss-JP-5
   type: ss
-  server: 156.146.38.168
+  server: 84.247.155.196
   port: 443
-  cipher: aes-128-gcm
-  password: "shadowsocks"
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
   udp: true
-- name: shadowsocks-1875023016
+- name: ss-JP-6
   type: ss
-  server: 185.230.230.18
+  server: 84.247.155.196
+  port: 80
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  udp: true
+- name: ss-ST-7
+  type: ss
+  server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: shadowsocks-1827146248
+- name: ss-ST-8
   type: ss
-  server: 37.19.198.160
-  port: 443
-  cipher: aes-128-gcm
-  password: "shadowsocks"
-  udp: true
-- name: shadowsocks-1827146556
-  type: ss
-  server: 156.146.38.167
-  port: 443
-  cipher: aes-128-gcm
-  password: "shadowsocks"
-  udp: true
-- name: shadowsocks-1827146122
-  type: ss
-  server: 37.19.198.236
-  port: 443
-  cipher: aes-128-gcm
-  password: "shadowsocks"
-  udp: true
-- name: shadowsocks-1875022941
-  type: ss
-  server: 193.151.160.9
+  server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: shadowsocks-1875129452
+- name: ss-ST-9
   type: ss
-  server: 95.215.201.18
+  server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: shadowsocks-1827146375
+- name: ss-ST-10
   type: ss
-  server: 173.244.56.6
-  port: 443
-  cipher: aes-128-gcm
-  password: "shadowsocks"
-  udp: true
-- name: shadowsocks-1827146051
-  type: ss
-  server: 37.19.198.243
-  port: 443
-  cipher: aes-128-gcm
-  password: "shadowsocks"
-  udp: true
-- name: shadowsocks-1875023024
-  type: ss
-  server: 193.151.163.18
+  server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: shadowsocks-1875022945
+- name: ss-ST-11
   type: ss
-  server: 45.86.51.18
+  server: 202.50.253.18
   port: 19999
   cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: shadowsocks-1827147591
+- name: ss-ST-12
   type: ss
-  server: 15.204.247.206
-  port: 4444
-  cipher: aes-256-gcm
-  password: "pKEW8JPByTVTLtM"
-  udp: true
-- name: shadowsocks-1875129451
-  type: ss
-  server: 193.151.160.18
+  server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
-  password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: shadowsocks-1827146131
-  type: ss
-  server: 156.146.38.169
-  port: 443
-  cipher: aes-128-gcm
-  password: "shadowsocks"
-  udp: true
-- name: shadowsocks-1827146529
-  type: ss
-  server: 198.98.53.130
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: "eDfN7SODQceIOmIAbtJJtK"
-  udp: true
-- name: vless-1941532362
+- name: vless-US-13
   type: vless
-  server: saas.sin.fan
+  server: 45.76.172.197
   port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  uuid: b256c867-a020-48e0-be80-1b079f2613a2
   encryption: none
   udp: true
   tls: true
-  servername: vp12.1145678.xyz
+  servername: itunes.apple.com
+  reality-opts:
+    public-key: Ag8SQ5QdqfHO9pKWA93kqGmH5EQo7Xm5Z4RbPnwPBBE
+    short-id: ff3597db
   network: ws
   ws-opts:
-    path: /torrent/documents/photos
-    headers:
-      Host: vp12.1145678.xyz
-- name: vless-1942077252
+    path: /ws
+- name: vless-US-14
   type: vless
-  server: saas.sin.fan
-  port: 2096
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  encryption: none
-  udp: true
-  tls: true
-  servername: vp13.1145678.xyz
-  network: ws
-  ws-opts:
-    path: /index/content
-    headers:
-      Host: vp13.1145678.xyz
-- name: vless-1941532359
-  type: vless
-  server: saas.sin.fan
-  port: 2053
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  encryption: none
-  udp: true
-  tls: true
-  servername: vp11.1145678.xyz
-  network: ws
-  ws-opts:
-    path: /videos/forum
-    headers:
-      Host: vp11.1145678.xyz
-- name: 美国_318198
-  type: vless
-  server: 170.168.32.125
+  server: 45.32.69.110
   port: 443
-  uuid: 148917bd-0b37-42b8-98f4-aa94ca73e75a
-  network: tcp
+  uuid: 1572b9c5-d741-46eb-b4a2-a5d23958dfbe
+  encryption: none
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: travel.yandex.ru
+  servername: itunes.apple.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: tp7awfnKLbhIDkdYlT7Avf-SfUwt7ncX5oyWS5wQmR0
-    short-id: 6d
+    public-key: 6l-Yq_zkVrnExw8AVv85VwoYnfNc8-dRSpoj_AA-fxY
+    short-id: c5cde18f
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: vless-US-15
+  type: vless
+  server: 51.81.203.63
+  port: 443
+  uuid: cb2dbb6a-a1ea-4023-9ace-6466cee57241
+  encryption: none
+  udp: true
+  tls: true
+  servername: www.icloud.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: nqwCf6oW49tEtmQ0EzxigZ0uu1pg0E30CS54G40Iti0
+    short-id: 4477382ff6d3d41c
+  flow: xtls-rprx-vision
+- name: vless-US-16
+  type: vless
+  server: 31.172.69.31
+  port: 8443
+  uuid: 9c6e83fc-b755-4ad4-9b0a-14b610153d8f
+  encryption: none
+  udp: true
+  tls: true
+  servername: www.samsung.com
+  client-fingerprint: qq
+  reality-opts:
+    public-key: H43_itYl9CE0AJiCktUfriENFmixY_MTHgX8slCrN2Q
+    short-id: a4e32c324d86cfdf
+  flow: xtls-rprx-vision
+- name: vless-US-17
+  type: vless
+  server: 91.196.33.157
+  port: 443
+  uuid: 7b22dce8-7ebd-425b-8ca4-7b6190321985
+  encryption: none
+  udp: true
+  tls: true
+  servername: b.us-1.bnc-gt.co.uk
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: vless-US-18
+  type: vless
+  server: 169.40.42.35
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  encryption: none
+  udp: true
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+- name: vless-US-19
+  type: vless
+  server: 169.40.42.74
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  encryption: none
+  udp: true
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+- name: vless-US-20
+  type: vless
+  server: 154.26.188.52
+  port: 443
+  uuid: 91ad30e9-ab06-4b4c-9fb9-1c2aa97d8b3a
+  encryption: none
+  udp: true
+  tls: true
+  servername: www.amazon.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Njwb7fCl8PXKOs3owDB-gjzbmEyEewlL6JlMKwMTUQc
+    short-id: b46b142b
+  flow: xtls-rprx-vision
+- name: vless-US-21
+  type: vless
+  server: 15.204.97.214
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  encryption: none
+  udp: true
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  flow: xtls-rprx-vision
+- name: vless-US-22
+  type: vless
+  server: ww13.levikogjgfdd.ir
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  encryption: none
+  udp: true
+  tls: true
+  servername: fuck.rkn
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  flow: xtls-rprx-vision
+- name: vless-US-23
+  type: vless
+  server: 144.202.126.147
+  port: 443
+  uuid: 45d51389-0c38-4843-8ae8-cffb94e97a72
+  encryption: none
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: jO7THaLxz0Oz3kePAJcuwcKNTlsWoEWGh18zzRmiXgo
+    short-id: 77c4230d
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: vless-US-24
+  type: vless
+  server: 185.168.208.190
+  port: 47443
+  uuid: 1fe01c8a-ab37-4e95-bbfc-95d4a608931e
+  encryption: none
+  udp: true
+  tls: true
+  servername: us-1.waspguard.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: hz7rzdHvTAVwfy48pa6313yBF-sV7V0svvPVnl95bgY
+    short-id: ae97246a8f799854
+  flow: xtls-rprx-vision
+- name: vless-US-25
+  type: vless
+  server: fast.145779.xyz
+  port: 2053
+  uuid: c83f15bf-1817-4ec8-a19f-6393d226434c
+  encryption: none
+  udp: true
+  tls: true
+  servername: fast.145779.xyz
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws-tesla
+    headers:
+      Host: fast.145779.xyz
+- name: vless-US-26
+  type: vless
+  server: 169.40.42.231
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  encryption: none
+  udp: true
+  tls: true
+  servername: yahoo.com
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+- name: vless-US-27
+  type: vless
+  server: 169.40.42.89
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  encryption: none
+  udp: true
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+- name: vless-US-28
+  type: vless
+  server: 169.40.42.235
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  encryption: none
+  udp: true
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+- name: vless-US-29
+  type: vless
+  server: 169.40.42.90
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  encryption: none
+  udp: true
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: ios
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
+- name: vless-US-30
+  type: vless
+  server: 169.40.42.168
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  encryption: none
+  udp: true
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  flow: xtls-rprx-vision
 proxy-groups:
 - name: 自动选择
   type: url-test
@@ -204,53 +366,69 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - shadowsocks-1827146549
-  - shadowsocks-1827146742
-  - shadowsocks-1827146667
-  - shadowsocks-1827146815
-  - shadowsocks-1875023016
-  - shadowsocks-1827146248
-  - shadowsocks-1827146556
-  - shadowsocks-1827146122
-  - shadowsocks-1875022941
-  - shadowsocks-1875129452
-  - shadowsocks-1827146375
-  - shadowsocks-1827146051
-  - shadowsocks-1875023024
-  - shadowsocks-1875022945
-  - shadowsocks-1827147591
-  - shadowsocks-1875129451
-  - shadowsocks-1827146131
-  - shadowsocks-1827146529
-  - vless-1941532362
-  - vless-1942077252
-  - vless-1941532359
-  - 美国_318198
+  - ss-US-1
+  - ss-JP-2
+  - ss-JP-3
+  - ss-JP-4
+  - ss-JP-5
+  - ss-JP-6
+  - ss-ST-7
+  - ss-ST-8
+  - ss-ST-9
+  - ss-ST-10
+  - ss-ST-11
+  - ss-ST-12
+  - vless-US-13
+  - vless-US-14
+  - vless-US-15
+  - vless-US-16
+  - vless-US-17
+  - vless-US-18
+  - vless-US-19
+  - vless-US-20
+  - vless-US-21
+  - vless-US-22
+  - vless-US-23
+  - vless-US-24
+  - vless-US-25
+  - vless-US-26
+  - vless-US-27
+  - vless-US-28
+  - vless-US-29
+  - vless-US-30
 - name: 手动选择
   type: select
   proxies:
   - 自动选择
-  - shadowsocks-1827146549
-  - shadowsocks-1827146742
-  - shadowsocks-1827146667
-  - shadowsocks-1827146815
-  - shadowsocks-1875023016
-  - shadowsocks-1827146248
-  - shadowsocks-1827146556
-  - shadowsocks-1827146122
-  - shadowsocks-1875022941
-  - shadowsocks-1875129452
-  - shadowsocks-1827146375
-  - shadowsocks-1827146051
-  - shadowsocks-1875023024
-  - shadowsocks-1875022945
-  - shadowsocks-1827147591
-  - shadowsocks-1875129451
-  - shadowsocks-1827146131
-  - shadowsocks-1827146529
-  - vless-1941532362
-  - vless-1942077252
-  - vless-1941532359
-  - 美国_318198
+  - ss-US-1
+  - ss-JP-2
+  - ss-JP-3
+  - ss-JP-4
+  - ss-JP-5
+  - ss-JP-6
+  - ss-ST-7
+  - ss-ST-8
+  - ss-ST-9
+  - ss-ST-10
+  - ss-ST-11
+  - ss-ST-12
+  - vless-US-13
+  - vless-US-14
+  - vless-US-15
+  - vless-US-16
+  - vless-US-17
+  - vless-US-18
+  - vless-US-19
+  - vless-US-20
+  - vless-US-21
+  - vless-US-22
+  - vless-US-23
+  - vless-US-24
+  - vless-US-25
+  - vless-US-26
+  - vless-US-27
+  - vless-US-28
+  - vless-US-29
+  - vless-US-30
 rules:
 - MATCH,自动选择
