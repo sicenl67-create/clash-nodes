@@ -104,7 +104,7 @@ export default class KissKH extends Spider {
             return {list: out};
         } catch (e) {
             this.log("homeVideoContent: " + e);
-            return {list: []};
+            return {list: [{vod_id: "err", vod_name: "ERR:" + String(e), vod_pic: "", vod_remarks: "debug"}]};
         }
     }
 
@@ -134,7 +134,7 @@ export default class KissKH extends Spider {
             return page(items, pageNum, PAGE_SIZE, total);
         } catch (e) {
             this.log("categoryContent " + tid + ": " + e);
-            return page([], pageNum, PAGE_SIZE);
+            return page([{vod_id: "err", vod_name: "ERR:" + String(e), vod_pic: "", vod_remarks: tid}], pageNum, PAGE_SIZE);
         }
     }
 
