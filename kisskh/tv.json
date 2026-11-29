@@ -2,11 +2,31 @@
   "name": "KissKH",
   "sites": [
     {
-      "key": "kisskh",
-      "name": "KissKH",
+      "key": "kisskh_ovh",
+      "name": "KissKH (ovh)",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/sicenl67-create/clash-nodes/main/kisskh/kisskh.js?v=3",
-      "ext": "",
+      "ext": "https://kisskh.ovh",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "kisskh_is",
+      "name": "KissKH (is)",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/sicenl67-create/clash-nodes/main/kisskh/kisskh.js?v=3",
+      "ext": "https://kisskh.is",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "kisskh_do",
+      "name": "KissKH (do)",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/sicenl67-create/clash-nodes/main/kisskh/kisskh.js?v=3",
+      "ext": "https://kisskh.do",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
