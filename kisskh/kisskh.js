@@ -197,7 +197,7 @@ export default class KissKH extends Spider {
 
     async playerContent(flag, id, vipFlags) {
         const epId = String(id || "").replace(/[^0-9]/g, "");
-        if (!epId) return {parse: 0, url: ""};
+        if (!epId) return {parse: 0, url: "", msg: "播放地址无效"};
         try {
             const kkey = await this.key(epId, "vid");
             if (!kkey) throw new Error("empty kkey");
@@ -214,7 +214,7 @@ export default class KissKH extends Spider {
             };
         } catch (e) {
             this.log("playerContent " + epId + ": " + e);
-            return {parse: 0, url: ""};
+            return {parse: 0, url: "", msg: "取流失败，换个节点或稍后再试"};
         }
     }
 
