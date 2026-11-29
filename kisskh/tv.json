@@ -30,6 +30,16 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
+    },
+    {
+      "key": "kisskh_co",
+      "name": "KissKH (co)",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/sicenl67-create/clash-nodes/main/kisskh/kisskh.js?v=3",
+      "ext": "https://kisskh.co",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
     }
   ]
 }
