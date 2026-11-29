@@ -2,7 +2,7 @@
 // 接口: https://github.com/sicenl67-create/kisskh-tvbox
 // 用法: tv.json 中 type=3, api 指向本文件, ext 可填镜像站(默认 https://kisskh.do)
 
-import {Spider} from "catvod";
+import {Spider, page} from "catvod";
 
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36";
 const SIGN = "https://enc-dec.app/api/enc-kisskh";
@@ -109,7 +109,7 @@ export default class KissKH extends Spider {
     }
 
     async categoryContent(tid, pg, filter, extend) {
-        const page = Math.max(1, parseInt(pg, 10) || 1);
+        const pageNum = Math.max(1, parseInt(pg, 10) || 1);
         const cat = findCat(String(tid)) || CATS[0];
         try {
             if (cat.api) {
@@ -117,10 +117,10 @@ export default class KissKH extends Spider {
                 const items = [];
                 const src = arr || [];
                 for (let i = 0; i < src.length; i++) items.push(card(src[i]));
-                return this.page(items, page, PAGE_SIZE);
+                return page(items, pageNum, PAGE_SIZE);
             }
             const q = cat.q || {};
-            const url = "/api/DramaList/List?page=" + page
+            const url = "/api/DramaList/List?page=" + pageNum
                 + "&type=" + (q.type == null ? 0 : q.type)
                 + "&sub=0&country=" + (q.country == null ? 0 : q.country)
                 + "&status=" + (q.status == null ? 0 : q.status)
@@ -131,24 +131,24 @@ export default class KissKH extends Spider {
             const items = [];
             for (let i = 0; i < src.length; i++) items.push(card(src[i]));
             const total = d && d.totalCount ? d.totalCount : items.length;
-            return this.page(items, page, PAGE_SIZE, total);
+            return page(items, pageNum, PAGE_SIZE, total);
         } catch (e) {
             this.log("categoryContent " + tid + ": " + e);
-            return this.page([], page, PAGE_SIZE);
+            return page([], pageNum, PAGE_SIZE);
         }
     }
 
     async searchContent(key, quick, pg) {
-        const page = Math.max(1, parseInt(pg, 10) || 1);
+        const pageNum = Math.max(1, parseInt(pg, 10) || 1);
         try {
             const arr = await this.getJSON("/api/DramaList/Search?q=" + encodeURIComponent(key) + "&type=0");
             const src = arr || [];
             const items = [];
             for (let i = 0; i < src.length; i++) items.push(card(src[i]));
-            return this.page(items, page, PAGE_SIZE);
+            return page(items, pageNum, PAGE_SIZE);
         } catch (e) {
             this.log("searchContent " + key + ": " + e);
-            return this.page([], page, PAGE_SIZE);
+            return page([], pageNum, PAGE_SIZE);
         }
     }
 
