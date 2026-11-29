@@ -10,7 +10,13 @@
 https://gh-proxy.com/https://raw.githubusercontent.com/sicenl67-create/clash-nodes/main/kisskh/tv.json
 ```
 
-直连 GitHub 的备用写法（需能打开 raw.githubusercontent.com）：
+备用链接（加速站挂了时换这条，内容相同）：
+
+```
+https://ghfast.top/https://raw.githubusercontent.com/sicenl67-create/clash-nodes/main/kisskh/tv.json
+```
+
+再备用（需能打开 raw.githubusercontent.com）：
 
 ```
 https://raw.githubusercontent.com/sicenl67-create/clash-nodes/main/kisskh/tv.json
